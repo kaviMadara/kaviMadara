@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Madara Wijesinghe
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=40&pause=1200&color=00F5FF&center=true&vCenter=true&width=1000&lines=🚀+Senior+Software+Engineer;💻+Full+Stack+Developer;☁️+Cloud+Engineer;🤖+AI+%26+IoT+Specialist;🎨+UI%2FUX+Engineer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=40&pause=1200&color=00F5FF&center=true&vCenter=true&width=1000&lines=🚀+Senior+Software+Engineer;💻+Full+Stack+Developer;🎨+UI%2FUX+Designer;📡+IoT+%26+AI-Powered+Platforms;📱+Mobile+%26+Web+Apps" />
 </p>
 
 <p align="center">
 <a href="https://github.com/kaviMadara"><img src="https://img.shields.io/github/followers/kaviMadara?label=Followers&logo=github&style=for-the-badge&color=00F5FF&logoColor=white"/></a>
-<a href="https://github.com/kaviMadara?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-100%2B_Projects-00F5FF?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/kaviMadara?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View-00F5FF?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://kaviemadara.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-FF006E?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 <a href="https://linkedin.com/in/madara-wijesinghe/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
@@ -17,7 +17,7 @@
 
 > *Code with purpose. Design with empathy. Build for impact.*
 
-I'm a **Senior Software Engineer** with **4+ years** of experience building scalable enterprise applications and cloud-native solutions. Passionate about turning complex problems into elegant, user-centered solutions.
+I'm a **Senior Software Engineer** with **around 5 years** of full-stack and UI/UX experience, currently at Nimbus Venture building IoT- and AI-powered platforms for public transport, logistics and fleet management. I've delivered products across **logistics, transportation, manufacturing, e-commerce, education and health-tech**, mentored team members, and managed multiple projects at once. I'm currently pursuing an **MSc in Computer Science (Information Technology Management)**.
 
 <table>
 <tr>
@@ -25,22 +25,21 @@ I'm a **Senior Software Engineer** with **4+ years** of experience building scal
 
 ### 🔥 What I Do
 - 🏗️ Full-Stack Development (Frontend & Backend)
-- ☁️ Cloud Architecture (Azure, AWS)
-- 🤖 AI/ML & IoT Solutions
-- 📱 Mobile Application Development
-- 🎨 UI/UX Design & Prototyping
-- 🚀 DevOps & Infrastructure
+- 🎨 UI/UX Design & Prototyping in Figma
+- 📡 IoT- and AI-Powered Platforms
+- 📱 Mobile Apps (Flutter, Angular PWA)
+- ☁️ Deployment on Azure, with AWS experience
+- 🤖 AI-Assisted Development (AWS Kiro, GitHub Copilot)
 
 </td>
 <td width="50%">
 
-### 📚 Education & Expertise
-- 🎓 MSc in IT Management
-- 💼 5+ Enterprise Clients
-- 🌍 Global Project Experience
-- 🏆 Full-Stack Architecture
-- 🔐 Security & Best Practices
-- ⚡ Performance Optimization
+### 📚 Education & Experience
+- 🎓 MSc in Computer Science (IT Management), Staffordshire University, UK (in progress)
+- 🎓 HND in Computing (Software Engineering), Pearson, UK
+- 🎓 Diploma in Computer System Design, NIBM
+- 🌍 Local and international clients, including a Singapore-based client
+- 👥 Mentoring and multi-project delivery
 
 </td>
 </tr>
@@ -55,63 +54,44 @@ I'm a **Senior Software Engineer** with **4+ years** of experience building scal
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### 🎨 Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-C69?style=for-the-badge&logo=sass&logoColor=white)
+![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
 ### 🔧 Backend
-![.NET Core](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### 📱 Mobile
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![PWA](https://img.shields.io/badge/Angular%20PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
 ### 🗄️ Databases
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-### ☁️ Cloud & DevOps
+### ☁️ Cloud & Version Control
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/Amazon%20AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088F0?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### 🎨 Design Tools
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Sketch](https://img.shields.io/badge/Sketch-F7931E?style=for-the-badge&logo=sketch&logoColor=white)
 
-### 🧪 Testing & Tools
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 🤖 AI/ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+### 🤖 AI Tools
+![AWS Kiro](https://img.shields.io/badge/AWS%20Kiro-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 ---
 
@@ -122,51 +102,71 @@ I'm a **Senior Software Engineer** with **4+ years** of experience building scal
 <td width="50%">
 
 ### 🚍 YamanBuddy
-Advanced transportation tracking and management system with real-time GPS integration and fleet analytics.
+IoT-powered web application for managing and monitoring Sri Lanka's public transport network, with vehicle tracking, route management, timetable scheduling, historical playback and dashboard-based data visualization using GPS-based IoT integration.
+
+**Tech:** Angular • .NET • SQL Server • Figma
 
 </td>
 <td width="50%">
 
-### 📦 Transport Management System
-Enterprise-grade logistics platform for route optimization and delivery tracking.
+### 📦 TMS (Transport Management System)
+AI- and IoT-powered logistics platform for goods transportation, with real-time vehicle tracking, algorithm-driven route prediction, optimal cargo arrangement, and sensor-based monitoring of fuel, temperature and security.
+
+**Tech:** React • Spring Boot • MySQL • Figma
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🏭 Manufacturing Execution System
-Real-time production monitoring and quality control system for industrial operations.
+### 🚛 FMS Mobile App
+Fleet management platform for tracking, alerts, maintenance and reporting, built for fleet managers, maintenance teams and business owners who want better control of cost.
+
+**Tech:** Flutter
 
 </td>
 <td width="50%">
 
-### 🏫 School Management System
-Comprehensive educational platform with attendance, grades, and communication modules.
+### 🏭 MES (Manufacturing Execution System)
+System to track production and manage the entire apparel process, with optimized SQL Server stored procedures, GitHub version control and Azure deployment.
+
+**Tech:** Angular • .NET • SQL Server • Figma • Azure
 
 </td>
 </tr>
 <tr>
+<td width="50%">
+
+### 📲 MES Mobile PWA
+Mobile companion app for the MES web application, extending its features to mobile devices.
+
+**Tech:** Angular PWA • Ionic • .NET • SQL Server • Figma
+
+</td>
 <td width="50%">
 
 ### 🛒 NCCSL E-Commerce
-High-performance online marketplace with payment integration and inventory management.
+E-commerce application owned by the National Chamber of Commerce of Sri Lanka, selling Sri Lankan-made products to foreign markets.
 
-**Tech:** Next.js • Node.js • MongoDB • Stripe
-
-</td>
-<td width="50%">
-
-### 🩺 Healthcare Diagnostic Platform
-AI-powered medical diagnostics system with patient management and telemedicine features.
+**Tech:** HTML • CSS • JavaScript • Bootstrap • PHP
 
 </td>
 </tr>
 <tr>
-<td colspan="2" width="100%">
+<td width="50%">
 
-### 🐘 Elephant Tracking System
-IoT-enabled wildlife monitoring system for conservation with real-time geolocation and behavioral analysis.
+### 🏫 Raffles Kidz
+Web-based school management system for a preschool in Singapore, covering front end, back end and UI/UX design.
+
+**Tech:** React • Spring Boot • MySQL • Figma
+
+</td>
+<td width="50%">
+
+### 🩺 Cameos-P
+Diagnostic system for checking symptoms.
+
+**Tech:** Angular • Bootstrap • .NET • MySQL • Figma
 
 </td>
 </tr>
@@ -214,32 +214,37 @@ IoT-enabled wildlife monitoring system for conservation with real-time geolocati
 <tr>
 <td>
 
-**🎨 Frontend Architecture**
-- Component-based design
-- State management (Redux, NgRx)
-- Performance optimization
-- Responsive design
-- Accessibility (WCAG)
+**🎨 Frontend & Design**
+- Angular and React applications
+- Figma-to-code UI/UX workflow
+- Responsive web design
+- Component libraries (PrimeNG, Bootstrap)
 
 </td>
 <td>
 
-**🔧 Backend Development**
-- RESTful & GraphQL APIs
-- Microservices architecture
-- Database optimization
-- Authentication & Security
-- API documentation
+**🔧 Backend & Data**
+- .NET and Spring Boot back ends
+- SQL Server stored procedure optimization
+- MySQL database design
+- PHP applications
 
 </td>
 <td>
 
-**☁️ Cloud Solutions**
-- Cloud infrastructure
-- CI/CD pipelines
-- Infrastructure as Code
-- Serverless architecture
-- Container orchestration
+**📱 Mobile**
+- Flutter apps
+- Angular PWA
+- Ionic framework
+
+</td>
+<td>
+
+**☁️ Cloud & Tooling**
+- Azure deployment
+- AWS
+- Git and GitHub version control
+- AI-assisted development (AWS Kiro, GitHub Copilot)
 
 </td>
 </tr>
@@ -247,13 +252,13 @@ IoT-enabled wildlife monitoring system for conservation with real-time geolocati
 
 ---
 
-## 📊 Dynamic Metrics
+## 📊 At a Glance
 
 <div align="center">
 
-| 💻 Experience | 🎯 Projects | 👥 Clients | 📚 Open Source |
+| 💻 Experience | 🎯 Products Delivered | 🏢 Industry Domains | 🎓 Education |
 |:---:|:---:|:---:|:---:|
-| ![Years](https://img.shields.io/badge/4%2B-Years-FF006E?style=flat-square&logo=codetime&logoColor=white) | ![Projects](https://img.shields.io/badge/10%2B-Completed-00F5FF?style=flat-square&logo=github&logoColor=white) | ![Clients](https://img.shields.io/badge/5%2B-Served-FFD700?style=flat-square&logo=handshake&logoColor=black) | ![Status](https://img.shields.io/badge/Active-Contributor-6DB33F?style=flat-square&logo=git&logoColor=white) |
+| ![Years](https://img.shields.io/badge/~5-Years-FF006E?style=flat-square&logo=codetime&logoColor=white) | ![Projects](https://img.shields.io/badge/8-Products-00F5FF?style=flat-square&logo=github&logoColor=white) | ![Domains](https://img.shields.io/badge/6-Domains-FFD700?style=flat-square&logo=handshake&logoColor=black) | ![MSc](https://img.shields.io/badge/MSc-In%20Progress-6DB33F?style=flat-square&logo=googlescholar&logoColor=white) |
 
 </div>
 
@@ -274,16 +279,16 @@ IoT-enabled wildlife monitoring system for conservation with real-time geolocati
 
 ## 💡 What I'm Currently Exploring
 
-- 🔬 Advanced AI/ML implementations
-- 🌐 Web3 & Blockchain technologies
-- ⚡ Edge computing solutions
-- 📊 Real-time data analytics
-- 🎮 Game development with Unity
+- 🤖 AI-assisted development with AWS Kiro and GitHub Copilot
+- 📡 IoT and real-time data platforms
+- 📊 Dashboard-based data visualization
+- 🎓 MSc in Computer Science (Information Technology Management)
+
 ---
 
 ## 📫 Let's Collaborate!
 
-I'm open to exciting opportunities, freelance projects, and collaborations. Feel free to reach out!
+I'm open to exciting opportunities and collaborations. Feel free to reach out!
 
 <p align="center">
 <b>💌 kawiwijesinghe@gmail.com</b>
@@ -292,7 +297,7 @@ I'm open to exciting opportunities, freelance projects, and collaborations. Feel
 ---
 
 <p align="center">
-<sub>⭐ If you found this profile interesting, please consider giving it a star! It helps me reach more people.</sub>
+<sub>⭐ If you found this profile interesting, please consider giving it a star!</sub>
 </p>
 
 <p align="center">
