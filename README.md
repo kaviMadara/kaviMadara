@@ -17,7 +17,7 @@
 
 > *Code with purpose. Design with empathy. Build for impact.*
 
-I'm a **Senior Software Engineer** with **around 5 years** of full-stack and UI/UX experience, currently at Nimbus Venture building IoT- and AI-powered platforms for public transport, logistics and fleet management. I've delivered products across **logistics, transportation, manufacturing, e-commerce, education and health-tech**, mentored team members, and managed multiple projects at once. I'm currently pursuing an **MSc in Computer Science (Information Technology Management)**.
+I'm a **Senior Software Engineer** with **around 5 years** of full-stack and UI/UX experience, currently at Nimbus Venture building IoT- and AI-powered platforms for public transport, logistics and fleet management. I've delivered products across **logistics, transportation, manufacturing, e-commerce, education, health-tech and insurance**, mentored team members, and managed multiple projects at once. I'm currently pursuing an **MSc in Computer Science (Information Technology Management)**.
 
 <table>
 <tr>
@@ -170,6 +170,14 @@ Diagnostic system for checking symptoms.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" width="100%">
+
+### 💬 Customer Feedback System (MBSL Insurance)
+Customer feedback system for MBSL Insurance, designed and built end to end as a sole personal project.
+
+</td>
+</tr>
 </table>
 
 ---
@@ -258,7 +266,7 @@ Diagnostic system for checking symptoms.
 
 | 💻 Experience | 🎯 Products Delivered | 🏢 Industry Domains | 🎓 Education |
 |:---:|:---:|:---:|:---:|
-| ![Years](https://img.shields.io/badge/~5-Years-FF006E?style=flat-square&logo=codetime&logoColor=white) | ![Projects](https://img.shields.io/badge/8-Products-00F5FF?style=flat-square&logo=github&logoColor=white) | ![Domains](https://img.shields.io/badge/6-Domains-FFD700?style=flat-square&logo=handshake&logoColor=black) | ![MSc](https://img.shields.io/badge/MSc-In%20Progress-6DB33F?style=flat-square&logo=googlescholar&logoColor=white) |
+| ![Years](https://img.shields.io/badge/~5-Years-FF006E?style=flat-square&logo=codetime&logoColor=white) | ![Projects](https://img.shields.io/badge/9-Products-00F5FF?style=flat-square&logo=github&logoColor=white) | ![Domains](https://img.shields.io/badge/7-Domains-FFD700?style=flat-square&logo=handshake&logoColor=black) | ![MSc](https://img.shields.io/badge/MSc-In%20Progress-6DB33F?style=flat-square&logo=googlescholar&logoColor=white) |
 
 </div>
 
