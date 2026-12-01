@@ -199,13 +199,6 @@ Customer feedback system for MBSL Insurance, designed and built end to end as a 
 </a>
 </p>
 
-### 📈 Activity Graph
-<p align="center">
-<a href="https://github.com/kaviMadara">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaviMadara&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00F5FF&area_color=FF006E&point_color=00F5FF&line_color=FF006E"/>
-</a>
-</p>
-
 ### 🐍 Contribution Snake
 
 <picture>
